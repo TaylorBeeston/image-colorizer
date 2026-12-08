@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.11](https://github.com/TaylorBeeston/image-colorizer/compare/image-colorizer-v1.1.10...image-colorizer-v1.1.11) - 2026-12-08
+
+### Fixed
+
+- Include LICENSE.md in the published crate so the AUR package step can install it
+
 ## [1.1.10](https://github.com/TaylorBeeston/image-colorizer/compare/image-colorizer-v1.1.9...image-colorizer-v1.1.10) - 2026-12-08
 
 ### Fixed
