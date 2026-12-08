@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.10](https://github.com/TaylorBeeston/image-colorizer/compare/image-colorizer-v1.1.9...image-colorizer-v1.1.10) - 2026-12-08
+
+### Fixed
+
+- Update openssl-sys to 0.9.118 and openssl to 0.10.82 so the build works with OpenSSL 4
+
 ## [1.1.9](https://github.com/TaylorBeeston/image-colorizer/compare/image-colorizer-v1.1.8...image-colorizer-v1.1.9) - 2026-06-09
 
 ### Other
